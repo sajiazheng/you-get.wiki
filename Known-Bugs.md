@@ -15,5 +15,3 @@ Somebody may have a solution, confirming or waiting for pull requests:
 * **Kankan** (new site support)
   * [#214](https://github.com/soimort/you-get/issues/214)
   * Solution: [#437](https://github.com/soimort/you-get/issues/437)
-* **QQ** (broken on some videos)
-  * [#663#issuecomment-147175299](https://github.com/soimort/you-get/issues/663#issuecomment-147175299)
