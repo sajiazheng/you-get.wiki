@@ -16,7 +16,7 @@ $ yaourt you-get-git
 
 # Ubuntu
 
-From PPA: https://launchpad.net/%7Ecos-lyk/+archive/ubuntu/moonsoft/+packages
+From PPA: https://launchpad.net/~cos-lyk/+archive/ubuntu/moonsoft/+packages
 
 ```
 $ sudo add-apt-repository ppa:cos-lyk/moonsoft
