@@ -11,7 +11,7 @@ $ sudo pacman -S you-get
 Or from AUR:
 
 ```
-$ yaourt you-get-git
+$ yaourt -S you-get-git
 ```
 
 ## Ubuntu
@@ -23,3 +23,7 @@ $ sudo add-apt-repository ppa:cos-lyk/moonsoft
 $ sudo apt-get update
 $ sudo apt-get install you-get
 ```
+
+## Slackware
+
+From the SlackBuilds Repository: https://slackbuilds.org/repository/14.1/network/you-get/
