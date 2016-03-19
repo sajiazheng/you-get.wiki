@@ -1,6 +1,6 @@
 Please feel free to add to this list.
 
-# Arch Linux
+## Arch Linux
 
 Available in `community`:
 
@@ -14,7 +14,7 @@ Or from AUR:
 $ yaourt you-get-git
 ```
 
-# Ubuntu
+## Ubuntu
 
 From PPA: https://launchpad.net/~cos-lyk/+archive/ubuntu/moonsoft/+packages
 
