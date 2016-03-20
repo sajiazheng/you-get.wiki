@@ -14,8 +14,19 @@
 
 * A: Use `noglob`.
 
+* Q: UnicodeDecodeError in Windows mintty (such as cygwin, [git-for-windows](https://github.com/git-for-windows/git/releases/latest), [msys2](http://msys2.github.io/) and [git-sdk](https://github.com/git-for-windows/build-extra/releases/latest))
 
-汉语最后翻译日期：2016年03月04日
+* A:
+    * Find a folder called site-packages under python3, for example:
+        * `$ python3`
+        * `>>> import site; site.getsitepackages()`
+        * It should print something like `['C:/git-sdk-64/mingw64/lib/python3.5/site-packages']`
+    * Create a new file `sitecustomize.py`
+        * `import sys`
+        * `sys.stdout = open(sys.stdout.fileno(), mode='w', encoding='utf8', buffering=1)`
+    * Save it to `C:/git-sdk-64/mingw64/lib/python3.5/site-packages/sitecustomize.py`
+
+汉语最后翻译日期：2016年03月20日
 
 * Q: Windows下编码问题。
 
@@ -34,3 +45,15 @@
 * Q: 命令行下，URL有些特殊字符被执行了(例如 `?`, `&`)。如何避免？
 
 * A: 使用 `noglob`.
+
+* Q: 在 Windows mintty 遇到 UnicodeDecodeError  ( 例如: cygwin, [git-for-windows](https://github.com/git-for-windows/git/releases/latest), [msys2](http://msys2.github.io/) 以及 [git-sdk](https://github.com/git-for-windows/build-extra/releases/latest))
+
+* A:
+    * 在python3目錄底下找到一個叫 `site-packages` 的目錄, 例如：
+        * `$ python3`
+        * `>>> import site; site.getsitepackages()`
+        * 這時應該會顯示類似這樣的輸出 `['C:/git-sdk-64/mingw64/lib/python3.5/site-packages']`
+    * 創建一個檔案 `sitecustomize.py`
+        * `import sys`
+        * `sys.stdout = open(sys.stdout.fileno(), mode='w', encoding='utf8', buffering=1)`
+    * 將它存到 `C:/git-sdk-64/mingw64/lib/python3.5/site-packages/sitecustomize.py`
