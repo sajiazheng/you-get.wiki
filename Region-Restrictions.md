@@ -10,4 +10,4 @@ With a proxy or VPN (located in unblocked countries) and a tool like [proxychain
 
 You may also use the `-x` option to specify an HTTP proxy to use explicitly for `you-get`.
 
-For extracting videos only available in China, you also have the option of `-y proxy.uku.im:8888` to employ a dedicated proxy kindly provided by the [Unblock-Youku](https://github.com/Unblocker/Unblock-Youku) project.
+For extracting videos only available in China, you also have the option of `-y proxy.uku.im:443` to employ a dedicated proxy kindly provided by the [Unblock-Youku](https://github.com/Unblocker/Unblock-Youku) project.
